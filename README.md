@@ -1,4 +1,6 @@
-# GIMA X MD
+<p align="center"><img src="assets/logo.jpg" width="320" alt="GIMA X MD"></p>
+
+<h1 align="center">GIMA X MD</h1>
 WhatsApp bot (Baileys) - multi session, pairing code login, auto reconnect.
 Runs on **Termux** and **Railway**.
 
