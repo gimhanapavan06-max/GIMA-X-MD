@@ -3,7 +3,7 @@ const yts = require('yt-search');
 const { download, AUDIO, isUrl } = require('../lib/ytdlp');
 
 module.exports = {
-  name: 'song', alias: ['play', 'mp3'], desc: 'Download a song (name or link)', category: 'download',
+  name: 'song', emoji: '🎵', alias: ['play', 'mp3'], desc: 'Download a song (name or link)', category: 'download',
   async run({ sock, m, from, text, reply, config }) {
     if (!text) return reply(`🎵 Usage: ${config.prefix}song <song name or YouTube link>`);
     let v;

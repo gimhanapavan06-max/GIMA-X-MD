@@ -1,5 +1,5 @@
 module.exports = {
-  name: 'sessions', alias: ['linked'], desc: 'List linked numbers', category: 'session', owner: true,
+  name: 'sessions', emoji: '📱', alias: ['linked'], desc: 'List linked numbers', category: 'session', owner: true,
   async run({ reply, manager, config }) {
     const l = manager.list();
     if (!l.length) return reply('No sessions.');

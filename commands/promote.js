@@ -1,6 +1,6 @@
 const { guardAdmin, getTarget } = require('../lib/group');
 module.exports = {
-  name: 'promote', desc: 'Make member admin', category: 'group', group: true,
+  name: 'promote', emoji: '⬆️', desc: 'Make member admin', category: 'group', group: true,
   async run(ctx) {
     const g = await guardAdmin(ctx); if (!g) return;
     const t = getTarget(ctx.m, ctx.args);

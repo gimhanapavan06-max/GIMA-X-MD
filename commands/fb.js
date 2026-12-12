@@ -2,7 +2,7 @@ const fs = require('fs');
 const { download, VIDEO, isUrl } = require('../lib/ytdlp');
 const HOST = /^https?:\/\/([\w-]+\.)?(facebook\.com|fb\.watch|fb\.com)\//i;
 module.exports = {
-  name: 'fb', alias: ['facebook'], desc: 'Facebook video downloader', category: 'download',
+  name: 'fb', emoji: '📘', alias: ['facebook'], desc: 'Facebook video downloader', category: 'download',
   async run({ sock, m, from, text, reply, config }) {
     const url = text.split(/\s+/)[0];
     if (!isUrl(url) || !HOST.test(url)) return reply('Usage: ' + config.prefix + 'fb <Facebook link>');

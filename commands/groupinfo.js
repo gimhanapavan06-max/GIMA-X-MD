@@ -1,5 +1,5 @@
 module.exports = {
-  name: 'groupinfo', alias: ['ginfo'], desc: 'Show group details', category: 'group', group: true,
+  name: 'groupinfo', emoji: '👥', alias: ['ginfo'], desc: 'Show group details', category: 'group', group: true,
   async run({ sock, from, reply }) {
     const g = await sock.groupMetadata(from);
     const admins = g.participants.filter(p => p.admin).length;

@@ -2,7 +2,7 @@ const fs = require('fs');
 const { download, VIDEO, isUrl } = require('../lib/ytdlp');
 const HOST = /^https?:\/\/([\w-]+\.)?(tiktok\.com)\//i;
 module.exports = {
-  name: 'tiktok', alias: ['tt'], desc: 'TikTok video downloader', category: 'download',
+  name: 'tiktok', emoji: '🎶', alias: ['tt'], desc: 'TikTok video downloader', category: 'download',
   async run({ sock, m, from, text, reply, config }) {
     const url = text.split(/\s+/)[0];
     if (!isUrl(url) || !HOST.test(url)) return reply('Usage: ' + config.prefix + 'tiktok <TikTok link>');

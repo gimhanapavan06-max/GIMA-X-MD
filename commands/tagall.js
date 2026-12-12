@@ -1,6 +1,6 @@
 const { guardAdmin } = require('../lib/group');
 module.exports = {
-  name: 'tagall', desc: 'Mention all members', category: 'group', group: true,
+  name: 'tagall', emoji: '📢', desc: 'Mention all members', category: 'group', group: true,
   async run(ctx) {
     const g = await guardAdmin(ctx); if (!g) return;
     const ids = g.meta.participants.map(p => p.id);

@@ -1,5 +1,5 @@
 module.exports = {
-  name: 'pair', desc: 'Link another number', category: 'session',
+  name: 'pair', emoji: '🔑', desc: 'Link another number', category: 'session',
   async run({ text, reply, isOwner, config, manager }) {
     if (config.pairAccess === 'owner' && !isOwner) return reply('❌ Only the owner can link numbers.');
     if (!text) return reply(`Usage: ${config.prefix}pair 94771234567`);

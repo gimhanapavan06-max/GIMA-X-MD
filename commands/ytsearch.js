@@ -1,6 +1,6 @@
 const yts = require('yt-search');
 module.exports = {
-  name: 'ytsearch', alias: ['yts'], desc: 'Search YouTube videos', category: 'search',
+  name: 'ytsearch', emoji: '🔎', alias: ['yts'], desc: 'Search YouTube videos', category: 'search',
   async run({ reply, text, config }) {
     if (!text) return reply(`Usage: ${config.prefix}ytsearch <words>`);
     const list = (await yts(text)).videos.slice(0, 5);

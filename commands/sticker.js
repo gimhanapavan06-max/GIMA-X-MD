@@ -1,7 +1,7 @@
 const { downloadMediaMessage, normalizeMessageContent } = require('@whiskeysockets/baileys');
 
 module.exports = {
-  name: 'sticker', alias: ['s'], desc: 'Image/video to sticker', category: 'sticker',
+  name: 'sticker', emoji: '🖼️', alias: ['s'], desc: 'Image/video to sticker', category: 'sticker',
   async run({ sock, m, from, reply, config, logger }) {
     let Sticker;
     try { ({ Sticker } = require('wa-sticker-formatter')); }

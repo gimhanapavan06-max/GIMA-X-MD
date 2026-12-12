@@ -2,7 +2,7 @@ const ORDER = ['group', 'main', 'download', 'sticker', 'search', 'session'];
 const ICON = { group: '👥', main: '🏠', download: '📥', sticker: '🖼️', search: '🔍', session: '🔐' };
 
 module.exports = {
-  name: 'menu', alias: ['help', 'list'], desc: 'Show all commands', category: 'main',
+  name: 'menu', emoji: '📜', alias: ['help', 'list'], desc: 'Show all commands', category: 'main',
   async run({ sendLogo, commands, config, startTime }) {
     const uniq = [...new Set(commands.values())];
     const groups = {};

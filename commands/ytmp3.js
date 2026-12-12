@@ -1,7 +1,7 @@
 const fs = require('fs');
 const { download, AUDIO, isUrl } = require('../lib/ytdlp');
 module.exports = {
-  name: 'ytmp3', desc: 'YouTube link to mp3 file', category: 'download',
+  name: 'ytmp3', emoji: '🎧', desc: 'YouTube link to mp3 file', category: 'download',
   async run({ sock, m, from, text, reply, config }) {
     if (!isUrl(text)) return reply(`Usage: ${config.prefix}ytmp3 <YouTube link>`);
     await reply('⏳ Downloading...');

@@ -2,7 +2,7 @@ const fs = require('fs');
 const yts = require('yt-search');
 const { download, VIDEO, isUrl } = require('../lib/ytdlp');
 module.exports = {
-  name: 'video', alias: ['ytmp4'], desc: 'Download a YouTube video', category: 'download',
+  name: 'video', emoji: '🎬', alias: ['ytmp4'], desc: 'Download a YouTube video', category: 'download',
   async run({ sock, m, from, text, reply, config }) {
     if (!text) return reply(`🎬 Usage: ${config.prefix}video <name or YouTube link>`);
     let url = text, title = 'video';
